@@ -1,0 +1,8 @@
+numpy
+pandas
+yfinance
+plotly
+scipy
+kaleido
+pytest
+jupyter
